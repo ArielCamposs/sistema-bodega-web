@@ -23,4 +23,8 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  /* Esto hace que todo sea un 5% más oscuro, matando el brillo excesivo */
+  filter: brightness(0.95);
+  @apply bg-slate-100;
+
 }
